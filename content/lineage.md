@@ -85,10 +85,11 @@ title_en: "Lineage"
 - 永平道元
 - 蕅益智旭
 - 晦山戒顯
-- 太虛大師
-- 虛雲老和尚
-- 弘一大師
-- 印順長老
+- 太虛唯心
+- 虛雲德清
+- 弘一演音
+- 印順盛正
+
 
 ### 中華禪法鼓宗
 
@@ -117,3 +118,8 @@ title_en: "Lineage"
 ![珍古德 Jane Goodall](assets/lineage/jane-goodall.png)
 
 **珍古德 Jane Goodall**
+
+### 全部生命
+**Ramana Maharshi**
+
+**楊定一**

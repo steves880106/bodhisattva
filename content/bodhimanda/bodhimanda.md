@@ -36,3 +36,7 @@ title_en: "Practice Centers"
 ## Jane Goodall Institute
 
 ![Jane Goodall Institute](../assets/practice-centers/jane-goodall-institute.png)
+
+## Sonoma Mountain Zen Center
+
+## Green Gulch Farm Zen Center
