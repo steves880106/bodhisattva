@@ -39,6 +39,6 @@ title_en: "Record of Manifesting the Teaching"
 
 無生即無虛妄，乃是空寂之心；知空寂而了法身，了法身而真解脫。
 
-## 筆記 Notes
 
-**神會禪師的悟境**
+
+(神會禪師的悟境)
