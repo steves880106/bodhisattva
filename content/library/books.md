@@ -36,11 +36,15 @@ title_en: "Reading List"
 
 - **The Book of Hope: A Survival Guide for Trying Times**
 
+## 鈴木俊隆
+- **Zen Mind, Beginner’s Mind 禪者的初心**
+- **Not Always So: Practicing the True Spirit of Zen**
+- **Branching Streams Flow in the Darkness：Zen Talks on the Sandokai**
+
 ## Others
 
 | Book Title | Author |
 | --- | --- |
-| **Zen Mind, Beginner’s Mind 禪者的初心** | **鈴木俊隆** |
 | **Zen and the Art of Motorcycle Maintenance: An Inquiry into Values 禪與摩托車維修的藝術** | **Robert M. Pirsig** |
 | **The Hero of A Thousand Faces 千面英雄** | **Joseph Campbell** |
 | **The Structure of Scientific Revolution 科學革命的結構** | **Thomas Kuhn** |
