@@ -185,7 +185,7 @@ Neti Neti
 ### 平等心
 
 ### 自心、自性
-自心 (能觀之心、作用)、自性 (體、本體)
+自心 (能觀之心、作用)(清淨心、空杯、禪者的初心、沒有煩惱的智慧心)、自性 (體、本體、普遍的、成佛的可能性)
 
 ### 不二
 
@@ -198,11 +198,13 @@ Neti Neti
 煩惱、菩提  
 動、靜  
 勝義諦 (Absolute realities)、世俗諦 (Apparent realities)  
-空、有  
+空、有
+好、壞
+自力、他力
+智慧、福德
 …
 
 ### 體驗 Experience、練習 Practice、方法 Method
-
 主、客、互動  
 十八界  
 根、塵、識
@@ -212,7 +214,6 @@ Neti Neti
 能夠無分別就是無念，能夠無念就能無住，能夠無住就能無相，能夠無相就見無我的自性。
 
 ### 六度 Six Paramitas
-
 **布施** Dona (giving)  
 **忍辱** Ksanti (patience)  
 **持戒** Sila (precepts)  
@@ -221,22 +222,20 @@ Neti Neti
 **般若** Prajna (wisdom)
 
 ### 四攝
-
 **布施**  
 **愛語**  
 **利行**  
 **同事**
 
-利用四種<u>**攝受**</u>方便之門令眾生產生一種好感和依附之心，當獲得眾生的信任，便可更容易使其親近佛法。
+利用四種**攝受**方便之門令眾生產生一種好感和依附之心，當獲得眾生的**信任**，便可更容易**使其親近佛法**。
 
 ### 體、相、用
 
 ### 中道 Middle Way
 
-<u>眾因緣生法，我說即是空，亦為是假名，亦是中道義</u>。
+眾因緣生法，我說即是空，亦為是假名，亦是中道義。
 
 **一心三觀**
-
 - 空(從假入空)
 - 假(從空入假)
 - 中(中道圓融)
@@ -247,37 +246,33 @@ Neti Neti
 
 ### 十二因緣 Twelve Nidanas
 
-無明 → 行 → **[<u>識 → 名色</u>]** → 六入 → [<u>觸</u>] → <u>**受**</u> → **[<u>愛</u>]** → <u>**[取]**</u> → 有 → 生 → 老死
+無明 → 行 → **[識 → 名色]** → 六入 → [觸] → **受** → **[愛]** → **[取]** → 有 → 生 → 老死
 
-Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold Base → <u>**Contact**</u> → <u>**Feeling**</u> → <u>**Craving**</u> → <u>**Clinging**</u> → Existence / Being → Birth → Aging & Death
+Ignorance → Formation → **Consciousness** → Name & Form → Sixfold Base → **Contact** → **Feeling** → **Craving** → **Clinging** → Being → Birth → Aging & Death
 
 ### [菩薩戒 Bodhisattva Precepts](../../../content/precepts/bodhisattva-precepts.md)
 
 ### 三十七道品 Bodhipakshika
 
 **The four foundation of mindfulness 四念住**
-
 - Mindfulness of body 觀身不淨
 - Mindfulness of sensations 觀受是苦
 - Mindfulness of mind 觀心無常
 - Mindfulness of dharmas 觀法無我
 
 **The four proper exertions 四正勤**
-
 - To keep unwholesome states not yet arisen from arising 未生惡令不生
 - To cease unwholesome states already arisen 已生惡令斷滅
 - To give rise to wholesome states not yet arisen 未生善令生起
 - To continue wholesome states already arisen 已生善令增長
 
 **The four steps to magical powers 四神足**
-
 - Concentration of desire 欲神足
 - Concentration of exertion 勤神足
 - Concentration of mind 心神足
 - Concentration of inquiry 觀神足
 
 **The five roots 五根**
-
 - Faith 信根
 - Diligence 進根
 - Mindfulness 念根
@@ -285,7 +280,6 @@ Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold
 - Wisdom 慧根
 
 **The five powers 五力**
-
 - Faith 信力
 - Diligence 精進力
 - Mindfulness 念力
@@ -293,7 +287,6 @@ Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold
 - Wisdom 慧力
 
 **The seven factors of enlightenment 七覺支**
-
 - Mindfulness 念覺支
 - Discernment 擇法覺支
 - Diligence 精進覺支
@@ -303,9 +296,8 @@ Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold
 - Equanimity 捨覺支
 
 **The eight noble path 八正道**
-
-- <u>Right View 正見</u>
-- <u>Right Intention 正思惟</u> (於色、受、想、行、識當正思惟 → 其<u>無常</u>如實知) (如理思維 = 從根源思維)
+- **Right View 正見**
+- **Right Intention 正思惟** (於色、受、想、行、識當正思惟 → 其**無常**如實知) (如理思維 = 從根源思維)
 - Right Speech 正語
 - Right Action 正業
 - Right Livelihood 正命
@@ -329,22 +321,18 @@ Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold
 ### 能所
 
 ### 三解脫門
-
 空 → 無相 → 無願
 
 ### 五時八教
 
 五時(教材資料庫)
-
 - 通五時、別五時
 
 化儀四教
-
 - 頓、漸、秘密、不定
 
 化法四教
-
-- 圓(**態度**)、別(**行願**)、通(知見)、藏(**方法**)
+- 圓(**態度**)、別(**行願**)、通(**知見**)、藏(**方法**)
 
 **佛以一音演說法，眾生隨類各得解。**
 
@@ -352,26 +340,19 @@ Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold
 
 **根本煩惱**
 
-認識自己
-
-妒忌 = 嗔？ 隨喜功德？
+**認識自己**
 
 慢心
-
 - 通常之慢、過慢、慢過慢、我慢、**增上慢**、卑劣慢、邪慢
 
 ### 慈悲、智慧
+**修行檢驗標準**: 慈悲沒有敵人，智慧不起煩惱。
 
 ### 散亂心、集中心、統一心、無心
 
-<u>**修行檢驗標準**</u>
-
 調心四層次
-
 **散亂心：** 剛開始時的心是散亂的、雜亂的，從散亂心用方法，這個方法使得心能夠傾向集中。
-
 **集中心：** 在修行過程中，必定先經過散亂心的掙扎，然後變成集中。
-
 **統一心：** 集中的心繼續不斷，念頭與念頭之間沒有空間的位置
 
 從集中心漸漸妄念愈來愈少，到完全沒有妄念、雜念，只有方法，此時就出現統一心。統一心有三個層次或現象，那就是**身心統一、內外統一 (空間)、前念與後念統一 (時間)**。但是，我們所期待的是無心，並不是這三個統一心，這都是過程。
@@ -379,10 +360,9 @@ Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold
 **外境：** 眼、耳、鼻、舌、身所接觸的客觀環境與人事  
 **內境：** 我們內心對這些事物產生的感受、妄想與煩惱。
 
-**無心：** 沒有執著分別、沒有煩惱妄想。(即定即慧，三業一貫相應)
+**無心：** 沒有執著分別、沒有煩惱妄想。(即定即慧，身口意三業一貫相應)(一致性、知行合一)（清淨心、禪者的初心）
 
 ### 漸修頓悟
-
 整體、一合相
 
 ### 摩訶般若波羅蜜
@@ -401,223 +381,138 @@ Ignorance → Formation → <u>**Consciousness**</u> → Name & Form → Sixfold
 
 ## 提醒
 
-> **佛祖之要，教觀而已矣。觀非教不正，教非觀不傳。有教無觀則罔，有觀無教則殆。**
+**佛祖之要，教觀而已矣。觀非教不正，教非觀不傳。有教無觀則罔，有觀無教則殆。** (by 蕅益智旭)
+- 解行並重、教觀並重。從禪出教，藉教悟宗。
+- 解行並重，活出佛法。
+- 一門深入，修行實踐。
 
-by 蕅益智旭
+**A cloud never dies.** (by Thay)
 
-解行並重、教觀並重。從禪出教，藉教悟宗。
+**老老實實的用方法。** (by 志龍 師兄)
 
-解行並重，活出佛法。  
-一門深入，修行實踐。
+**需要人做、正要人做、沒有人做的事，我來吧！** (by 聖嚴法師)
 
-> **A cloud never dies.**
+**道心第一，健康第二，學問第三。** (by 聖嚴法師)
 
-by Thay
-
-> **老老實實的用方法。**
-
-by 志龍 師兄
-
-> **需要人做、正要人做、沒有人做的事，我來吧！**
-
-by 聖嚴法師
-
-> **道心第一，健康第二，學問第三。**
-
-by 聖嚴法師
-
-> **在家人要想修行，只有靠自己，要嚴格管理自己，訂出一套可行的功課。**
-
+**在家人要想修行，只有靠自己，要嚴格管理自己，訂出一套可行的功課。** (by 沈家楨 居士)
 - 決心起早，訂立一個可行的早課。
 - 一年至少參加一次禪七 (不要短過七天)。
-- 將生活和修行打成一片。在日常生活中實行修行，隨時抓住機會
+- 將生活和修行打成一片。在日常生活中實行修行，隨時抓住機會。
 - 將布施的念頭常常放在心上，留心抓住機會。
 - 在家人修行要靠自己，別人幫不了多少忙，所以健康十分重要。身體健康，住世久長，修行、種福、積功德的機會也就增加，非常重要。
 
-by 沈家楨 居士
 
-> **隨時檢討認識自己。**
-
+**隨時檢討認識自己。** (by 沈家楨 居士)
 - 隨時檢討認識自己。認識自己的弱點。
 - 不要批評。包括了批評事及批評人。不是說不辨是非，在沒有證入本性或空性之前，應該要辨別是非，應該對是非有所取捨。
 
-by 沈家楨 居士
 
-> **不要以為一定有明天。**
 
-以為一定有明天，等明天再修的觀念，是在家人修行的大忌。
+**不要以為一定有明天。** (by 沈家楨 居士)
+- 以為一定有明天，等明天再修的觀念，是在家人修行的大忌。
 
-by 沈家楨 居士
 
-> **不要為煩惱所轉。**
+**不要為煩惱所轉。** (by 沈家楨 居士)
+- 煩惱不必怕，它會自生自滅。
+- 煩惱並不可怕，所怕的是為它所轉及由它所引起的業障。怨嗔、灰心、退心都是由煩惱所引起，也即是為煩惱所轉而產生的後果。
 
-煩惱不必怕，它會自生自滅。
 
-煩惱並不可怕，所怕的是為它所轉及由它所引起的業障。怨嗔、灰心、退心都是由煩惱所引起，也即是為煩惱所轉而產生的後果。
+**菩薩於法，應無所住而行布施。** (by 沈家楨 居士)
+-「應無所住」是修慧，「而行布施」是修福。「應無所住而行布施」連起來，就成為不住相的修福修慧，是無相功德。
+- 隨時抓住機會，儘量布施，任何好事，都將功德回向法界一切眾生。
+- 要存久遠心，不要急於求有所得，或求一切順利。
 
-by 沈家楨 居士
+**大鴨游大路，小鴨游小路，不游就沒有路。** (by 聖嚴法師的父親)
 
-> **菩薩於法，應無所住而行布施。**
+**根與芽**
 
-「應無所住」是修慧，「而行布施」是修福。「應無所住而行布施」連起來，就成為不住相的修福修慧，是無相功德。
+**道心之中有衣食，衣食之中無道心。** (by 坂本幸男 (其以靈空光謙禪師的法語勉勵聖嚴法師))
 
-隨時抓住機會，儘量布施，任何好事，都將功德回向法界一切眾生。
+**慈悲沒有敵人，智慧不起煩惱。** (by 聖嚴法師)
+- 修行自我檢驗標準
 
-要存久遠心，不要急於求有所得，或求一切順利。
+**No mud, no lotus.** (by Thay)
+- 煩惱即菩提
 
-by 沈家楨 居士
+**無事忙中老，空裡有哭笑，本來沒有我，生死皆可拋。** (by 聖嚴法師)
 
-> **大鴨游大路，小鴨游小路，不游就沒有路。**
+**修行要細水長流。** (by 聖嚴法師)
 
-by 聖嚴法師的父親
+**行事六要領：堅守原則，充分授權，尊重他人，關懷對方，主動溝通，隨時檢討。** (by 聖嚴法師)
 
-根與芽
 
-> **道心之中有衣食，衣食之中無道心。**
+**佛説般若波羅蜜，既非般若波羅蜜，是名般若波羅蜜。**
+- 符號、語言、文字的局限性。
 
-by 坂本幸男 (其以靈空光謙禪師的法語勉勵聖嚴法師)
+**人生的目的是來受報、還願的，人生的意義和價值，則是在於奉獻，自利利人、成己成人、增長福慧。** (by 聖嚴法師)
 
-> **慈悲沒有敵人，智慧不起煩惱。**
+**Ananda! That is not your Mind!**
 
-by 聖嚴法師
+**Self is absorbed naturally when the Mind rests in it own resonance of self nature.** (by Gilbert Gutierrez)
+- Natural Rhythm of Things.
 
-<u>**修行自我檢驗標準**</u>
 
-> **No mud, no lotus.**
 
-by Thay
+**In the true teaching of Lord Buddha, Complete Enlightenment is made of incomplete enlightenments. This means that in the heart of your daily mindful actions, thoughts, and speech, Complete Enlightenment is already there, and you should not strive to look for Complete Enlightenment anywhere else.** (by Thay)
 
-**煩惱即菩提**
 
-> **無事忙中老，空裡有哭笑，本來沒有我，生死皆可拋。**
+**Sitting with the Buddha, Ven. Ananda once said, "This is half of the holy life, lord: admirable friendship, admirable companionship, admirable camaraderie." The Buddha responded, "Don't say that, Ananda! Don't say that! Admirable friendship, admirable companionship, admirable camaraderie is actually the whole of the holy life.”**
 
-by 聖嚴法師
+**Without a sangha you lose your practice very soon.** (by Thay)
+- In order to cultivate and strengthen our Sangha, we first need to cultivate and strengthen our own practice. Once we know how to generate joy and happiness; once we know how to handle our suffering; and once we know how to listen deeply and speak lovingly in order to re-establish communication with our brothers and sisters, then we will have great success in Sangha-building. 
 
-> **修行要細水長流。**
+**Enjoy your life!** (by Shunryū Suzuki)
+- That is why we practice zazen. The kind of life you have is not so important. The most important thing is to be able to enjoy your life without being fooled by things.
 
-by 聖嚴法師
+**空花佛事，時時要做；水月道場，處處要建。** (by 虛雲老和尚)
 
-> **行事六要領：堅守原則，充分授權，尊重他人，關懷對方，主動溝通，隨時檢討。**
+**好的不喜歡，壞的不討厭。** (by 果醒法師)
 
-by 聖嚴法師
+**心中的媽媽不是媽媽。** (by 果醒法師)
 
-> **佛説般若波羅蜜，既非般若波羅蜜，是名般若波羅蜜。**
+**佛性常不動，現象有來去。** (by 果醒法師)
 
-符號、語言、文字的局限性。
+**Put back your chair!** (by 果元法師)
 
-> **人生的目的是來受報、還願的，人生的意義和價值，則是在於奉獻，自利利人、成己成人、增長福慧。**
+**修福修慧，樂此不疲。** (by 常興法師)
 
-by 聖嚴法師
+**和光同塵** (by 常興法師)
 
-> **Ananda! That is not your Mind!**
+**修行重要的是不要辜負自己，而不是對不起佛法。** (by 東初老和尚)
 
-> **Self is absorbed naturally when the Mind rests in it own resonance of self nature.**
 
-Natural Rhythm of Things.
+**你的所作所為都會帶來影響，而你要決定，想帶來哪一種影響。** (by Jane Goodall)
 
-by Gilbert Gutierrez
 
-> In the true teaching of Lord Buddha, Complete Enlightenment is made of incomplete enlightenments. This means that in the heart of your daily mindful actions, thoughts, and speech, Complete Enlightenment is already there, and you should not strive to look for Complete Enlightenment anywhere else.
+**I want to make sure that you all understand that each and every one of you has a role to play. You may not know it, you may not find it, but your life matters, and you are here for a reason.** (by Jane Goodall)
 
-by Thay
 
-Sitting with the Buddha, Ven. Ananda once said, "This is half of the holy life, lord: admirable friendship, admirable companionship, admirable camaraderie." The Buddha responded, "Don't say that, Ananda! Don't say that! Admirable friendship, admirable companionship, admirable camaraderie is actually the whole of the holy life.”
+**三分師徒，七分道友。** (by 東初老人)
 
-> **Without a sangha you lose your practice very soon.**
 
-In order to cultivate and strengthen our Sangha, we first need to cultivate and strengthen our own practice. Once we know how to generate joy and happiness; once we know how to handle our suffering; and once we know how to listen deeply and speak lovingly in order to re-establish communication with our brothers and sisters, then we will have great success in Sangha-building. by Thay
+**記得快樂 (**無條件的快樂**)。Happiness is for you to lose.** (by 楊定一)
 
-> **Enjoy your life!**
+**莫得少為足** (by 聖嚴法師)
+- 有漏是指一邊造作善因一邊享福報，不斷地造因得果，生滅不已，稱為有漏功德。
+- 禪修是為身心的健康、精神的昇華、智慧的開發；不要迷戀神祕的經驗，更不是要追求神通，否則會帶來身心的干擾。
 
-That is why we practice zazen. The kind of life you have is not so important. The most important thing is to be able to enjoy your life without being fooled by things.
+**The core teaching from Suzuki Roshi is not shikantaza but sincerity.** (by Gil Fronsdal)
 
-by Shunryū Suzuki
+**以度假的心情、欣賞的態度禪修** (by 常興法師)
 
-> **空花佛事，時時要做；水月道場，處處要建。**
+**生命依存於這個色身，其短暫無常。記得用生命活出佛法。** (by 果徹法師)
+- 隨伴業
 
-by 虛雲老和尚
+**指授即無，惟論見性，不論禪定解脫。**
 
-> **好的不喜歡，壞的不討厭。**
+**有道者得，無心者通。**
 
-by 果醒法師
+**無事忙中老，空裏有哭笑，本來沒有我，生死皆可拋。** (by 聖嚴法師)
 
-> **心中的媽媽不是媽媽。**
 
-by 果醒法師
+**一個學佛參禪的人，應當心如空中鳥跡，心中不留任何痕跡，時時如萬里無雲的虛空般，不論到哪裡，做了什麼，說了什麼，見了什麼，聽了什麼，都已是過眼雲煙，心中再也不必留下一絲牽掛。** (by 聖嚴法師)
 
-> **佛性常不動，現象有來去。**
-
-by 果醒法師
-
-> **Put back your chair!**
-
-by 果元法師
-
-> **修福修慧，樂此不疲。**
-
-by 常興法師
-
-> **和光同塵**
-
-by 常興法師
-
-> **修行重要的是不要辜負自己，而不是對不起佛法。**
-
-by 東初老和尚
-
-> **你的所作所為都會帶來影響，而你要決定，想帶來哪一種影響。**
-
-by Jane Goodall
-
-> **I want to make sure that you all understand that each and every one of you has a role to play. You may not know it, you may not find it, but your life matters, and you are here for a reason.**
-
-by Jane Goodall
-
-> **三分師徒，七分道友。**
-
-by 東初老人
-
-> **記得快樂 (**無條件的快樂**)。Happiness is for you to lose.**
-
-by 楊定一
-
-> **莫得少為足**
-
-by 聖嚴法師
-
-向外探求 vs 向內觀照
-
-有漏是指一邊造作善因一邊享福報，不斷地造因得果，生滅不已，稱為有漏功德。
-
-禪修是為身心的健康、精神的昇華、智慧的開發；不要迷戀神祕的經驗，更不是要追求神通，否則會帶來身心的干擾。
-
-> **The core teaching from Suzuki Roshi is not shikantaza but sincerity.**
-
-by Gil Fronsdal
-
-> **以度假的心情、欣賞的態度禪修**
-
-by 常興法師
-
-> **生命依存於這個色身，其短暫無常。記得用生命活出佛法。**
-
-by 果徹法師
-
-隨伴業
-
-> **指授即無，惟論見性，不論禪定解脫。**
-
-> **有道者得，無心者通。**
-
-> **無事忙中老，空裏有哭笑，本來沒有我，生死皆可拋。**
-
-by 聖嚴法師
-
-> **一個學佛參禪的人，應當心如空中鳥跡，心中不留任何痕跡，時時如萬里無雲的虛空般，不論到哪裡，做了什麼，說了什麼，見了什麼，聽了什麼，都已是過眼雲煙，心中再也不必留下一絲牽掛。**
-
-by 聖嚴法師
-
-> **知幻即離，不作方便；離幻即覺，亦無漸次。**
+**知幻即離，不作方便；離幻即覺，亦無漸次。**
 
 ![聖嚴師父：一個學佛參禪的人，應當心如空中鳥跡…](../../../content/assets/bodhisattva-path/sheng-yen-quote-card.jpeg)
 
