@@ -39,4 +39,3 @@ title_en: "Practice Centers"
 
 ## Sonoma Mountain Zen Center
 
-## Green Gulch Farm Zen Center
