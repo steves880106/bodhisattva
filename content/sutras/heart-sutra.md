@@ -73,14 +73,4 @@ It is real and not false.
 Therefore, recite the mantra of prajnaparamita:  
 Gate, Gate. Paragate. Parasamgate. Bodhi Svaha.
 
-गते गते पारगते पारसंगते बोधि स्वाहा  
-गते गते पारगते पारसंगते बोधि स्वाहा  
 गते गते पारगते पारसंगते बोधि स्वाहा
-
-## 筆記 Notes
-
-觀自在菩薩行深般若波羅蜜多時，照見五蘊皆空，度一切苦厄。
-
-**Gate gate pāragate pārasaṃgate bodhi svāhā**
-
-**無？**
