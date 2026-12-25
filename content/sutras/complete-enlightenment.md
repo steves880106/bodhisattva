@@ -18,7 +18,3 @@ At all times, do not give rise to deluded thoughts.
 [Yet] when deluded mentalities [arise], do not extinguish them.  
 Amidst deluded perceptions, do not add any discrimination.  
 When in [the state of] non-discrimination, do not distinguish it as being real.
-
-## 筆記 Notes
-
-知幻即離，不作方便；離幻即覺，亦無漸次
