@@ -6,8 +6,7 @@ title_en: "Reading List"
 # 文獻典籍 Reading List
 
 ## 聖嚴法師
-
-- [**聖嚴法師全集**](https://ddc.shengyen.org/) (Claude Code plugin: [steves880106/ddc](https://github.com/steves880106/ddc))
+[**聖嚴法師全集**](https://ddc.shengyen.org/) (Claude Code plugin: [steves880106/ddc](https://github.com/steves880106/ddc))
 - **聖嚴法師教禪坐**
 - **There Is No Suffering: A Commentary on the Heart Sutra**
 - **Faith in Mind - A Commentary on Seng Ts'an's Classic**
@@ -26,11 +25,12 @@ title_en: "Reading List"
 - **戒律學綱要**
 
 ## 一行禪師
-
 - **初戀三摩地** Cultivating the Mind of Love
 - **般若之心** The Heart of Understanding
 - **與生命有約** Our Appointment with Life
 - **佛陀之心** The Heart of the Buddha's Teaching
+- **正念的奇蹟** The Miracle of Mindfulness
+- 
 
 ## Jane Goodall
 
@@ -41,12 +41,17 @@ title_en: "Reading List"
 - **Not Always So: Practicing the True Spirit of Zen**
 - **Branching Streams Flow in the Darkness：Zen Talks on the Sandokai**
 
+## 楊定一
+- [**全部生命系列**](https://totality-of-life.com/)
+
 ## Others
 
-| Book Title | Author |
-| --- | --- |
-| **Zen and the Art of Motorcycle Maintenance: An Inquiry into Values 禪與摩托車維修的藝術** | **Robert M. Pirsig** |
-| **The Hero of A Thousand Faces 千面英雄** | **Joseph Campbell** |
-| **The Structure of Scientific Revolution 科學革命的結構** | **Thomas Kuhn** |
-| **傷心咖啡店之歌** | **朱少麟** |
-| **止觀禪** | **釋果暉** |
+- **Zen and the Art of Motorcycle Maintenance: An Inquiry into Values 禪與摩托車維修的藝術**  (by **Robert M. Pirsig**)
+- **The Hero of A Thousand Faces 千面英雄**  (by **Joseph Campbell**)
+- **The Structure of Scientific Revolution 科學革命的結構** (by **Thomas Kuhn**)
+- **傷心咖啡店之歌**  (by **朱少麟**)
+- **止觀禪**  (by **釋果暉**)
+- **Reflecting on a Mountain Lake：Teachings on Practical Buddhism** (by **Ani Tenzin Palmo**)
+- **The Power of Now: A Guide to Spiritual Enlightenment** (by **Eckhart Tolle**)
+- **What Makes You Not a Buddhist** (by **Khyentse Norbu**)
+
