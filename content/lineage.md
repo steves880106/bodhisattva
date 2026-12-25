@@ -119,7 +119,7 @@ title_en: "Lineage"
 
 **珍古德 Jane Goodall**
 
-## 藏傳佛教
+### 藏傳佛教
 **Dzongsar Jamyang Khyentse**
 
 
