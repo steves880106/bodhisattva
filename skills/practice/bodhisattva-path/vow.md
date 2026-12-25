@@ -4,7 +4,8 @@ title: "行願"
 
 # 行願
 
-**發阿耨多羅三藐三菩提(anuttara-samyak-saṃbodhi) 心。(無上正等正覺心)**
+**發阿耨多羅三藐三菩提心 anuttara-samyak-saṃbodhi。(無上正等正覺心)**
+**佛法是這麼的好，知道的人是這樣的少，誤解的人又是這樣的多。我要盡量的學習修行，要把我知道的佛法分享給他人。**
 
 (行願)
 
@@ -28,8 +29,6 @@ for the freedom and ease of body and mind.
 May sentient beings depart from suffering.  
 May the vows of the donors be fulfilled.
 
-> <u>**佛法是這麼的好，知道的人是這樣的少，誤解的人又是這樣的多。我要盡量的學習修行，要把我知道的佛法分享給他人。**</u>
-
 **法號：寬易**
 
 **法鼓山的共識**  
@@ -50,19 +49,24 @@ May the vows of the donors be fulfilled.
 時時心有法喜，念念不離禪悅。  
 處處觀音菩薩，聲聲阿彌陀佛。
 
-<u>**心靈環保 = 禪 (Chan)**</u>
+**心靈環保 = 禪 (Chan) = 根與芽**
 
-<u>**中華禪法鼓宗、承先啟後、續佛慧命、遷徙式的漢傳禪佛教**</u>  
-→ 具<u>包容性</u>與<u>消融性</u>，賦予了佛教積極住世、化世的精神。
+**中華禪法鼓宗、承先啟後、續佛慧命、遷徙式的漢傳禪佛教**
+→ 具**包容性**與**消融性**，賦予了佛教積極住世、化世的精神。
 
-> **Great robe of liberation.  
-> Field far beyond form and emptiness.  
-> Wearing the Tathagata’s teaching.  
-> Saving all beings.**
-
+**Robe Chant**
 Dai sai geda puku  
 Mu so fuku den e  
 Hi bu nyo rai kyo  
 Ko do sho shu jo
+Dai sai geda puku  
+Mu so fuku den e  
+Hi bu nyo rai kyo  
+Ko do sho shu jo
+Great robe of liberation.  
+Field far beyond form and emptiness.  
+Wearing the Tathagata’s teaching.  
+Saving all beings.
+
 
 ## [普賢十大行願品 *The Ten Great Aspirations of Samantabhadra Bodhisattva*](../../../content/sutras/samantabhadra-ten-vows.md)
