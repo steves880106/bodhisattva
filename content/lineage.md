@@ -7,7 +7,7 @@ title_en: "Lineage"
 
 ## 十方三世一切佛。一切菩薩摩訶薩
 
-*→ To know all the Buddhas of the past, present, and future, perceive that Dharmadhatu nature is all created by the mind.*
+→ To know all the Buddhas of the past, present, and future, perceive that Dharmadhatu nature is all created by the mind.
 
 時間：〈過去〉 → 〈現在、娑婆〉 → 〈未來〉  
 空間：〈東方淨琉璃〉 ← 〈現在、娑婆〉 → 〈西方極樂〉
@@ -118,6 +118,10 @@ title_en: "Lineage"
 ![珍古德 Jane Goodall](assets/lineage/jane-goodall.png)
 
 **珍古德 Jane Goodall**
+
+## 藏傳佛教
+**Dzongsar Jamyang Khyentse**
+
 
 ### 全部生命
 **Ramana Maharshi**
